@@ -9,6 +9,10 @@
 
 ---
 
+![CFX SCP Workstation Timeline Studio](assets/screenshots/01_timeline_hero.png)
+
+---
+
 ## 🌟 Overview
 
 **CFX SCP Workstation** is a standalone creative workstation purpose-built for video editors, scenepack creators, and post-production studios. It replaces tedious manual video cutting and face tagging with a unified hardware-accelerated pipeline:
@@ -23,24 +27,49 @@ $$\mathbf{\text{Media Ingest \& GPU Radar}} \longrightarrow \mathbf{\text{Timeli
 - Hardware-accelerated **NVIDIA NVDEC** and **D3D11VA** video decode pipeline offloads 100% of 4K H.264/HEVC decoding from CPU to GPU.
 - Scans full-length feature films at **6.0x+ real-time speed** (145+ FPS on NVIDIA GPUs).
 - Pre-warms proxy thumbnail LRU caches on the fly.
-- Linear workflow: the ingest radar auto-vanishes upon completion, keeping the editor clean and focused.
+- Linear progressive workflow: the ingest radar auto-vanishes upon completion, keeping the editor clean and focused.
+
+![GPU Boundary Detection Radar](assets/screenshots/02_gpu_boundary_radar.png)
+
+---
 
 ### 2. 🎞️ High-Performance Timeline Studio
 - **60 FPS Timeline Canvas**: Ultra-smooth rendering, timecode ruler, and precision playhead navigation.
 - **Continuous Playback Engine**: Stream uninterrupted across cut boundaries with zero playback pauses.
 - **Keyboard-First Workflow**: Seamless stepping with `↑` / `↓` keys, full-screen preview with `F`, ripple trimming, and quick clip tagging (`Q`).
 
+---
+
 ### 3. 👥 AI Character Detection & Custom Import
 - **ArcFace 512-dim Embeddings on GPU**: Powered by **DirectML** on NVIDIA GPUs, instantly clustering actor faces across lighting, makeup, and angle variations.
 - **Custom Import Selection**: Choose whether to import your **Single Lead (Hero)**, **Top Duo**, **Top 3**, **Top 4**, or any custom combination of detected characters with one click.
-- **Category Matrix Mapping**: Instantly associates recurring cuts to character roles (Hero, Heroine, Villain, etc.) in milliseconds via pure matrix dot-products.
+- **Character Categories Matrix**: Instantly associates recurring cuts to character roles (Hero, Heroine, Villain, Love Scenes, Fight Scenes, etc.) in milliseconds via pure matrix dot-products.
+
+<div align="center">
+  <img src="assets/screenshots/03_face_picker_import.png" alt="AI Face Picker & Custom Import Selection" width="49%" />
+  <img src="assets/screenshots/04_character_categories.png" alt="Character Categories Matrix" width="49%" />
+</div>
+
+---
 
 ### 4. 📦 Multi-Process Batch & Character Exporter
 - Export all cuts, selected timeline clips, or **export by specific character/category**.
 - Save as individual trimmed MP4s or join into one continuous character supercut.
 - Hardware-accelerated rendering using **NVIDIA NVENC** (HEVC / H.264) and Apple ProRes.
 
-### 5. 🔄 Silent In-Place Software Updates
+![Category & Character Exporter](assets/screenshots/05_category_export_modal.png)
+
+---
+
+### 5. ⚙️ Hardware Acceleration & Engine Preferences
+- Fine-grained control over GPU decoders, hardware encoders, face detection batch sizes, and thread pools.
+- Built-in hardware detection automatically configures optimal performance profiles for your NVIDIA / AMD / Intel GPU.
+
+![Hardware Acceleration Preferences](assets/screenshots/06_hardware_settings.png)
+
+---
+
+### 6. 🔄 Silent In-Place Software Updates
 - Built-in updater engine with **cryptographic SHA-256 hash verification**.
 - Seamless background checks for new versions.
 - In-place silent installer helper upgrades and relaunches the workstation without manual re-installation.
