@@ -1,89 +1,95 @@
-# CFX SCP Workstation 2.0 🎬⚡
+# CFX SCP Workstation 🎬⚡
 
 [![Release](https://img.shields.io/github/v/release/dilipparvee2603-ui/CFX-SCP-Release?color=ef4444&label=Latest%20Release)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-blue.svg)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release)
 [![Hardware Acceleration](https://img.shields.io/badge/GPU%20Acceleration-NVIDIA%20NVDEC%20%7C%20DirectML-76B900.svg)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release)
 [![License](https://img.shields.io/badge/License-Proprietary-orange.svg)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release)
 
-> **Official Distribution Repository** for **CFX SCP Workstation** &mdash; the high-performance, AI-powered scenepack, boundary detection, and character video editing workstation engineered by CFX Studios.
+> **Effortless scenepack creation — without the clutter of Premiere Pro.**  
+> Cut full movies, find character scenes with AI, and export clean clips in minutes.
 
 ---
 
-![CFX SCP Workstation Timeline Studio](assets/screenshots/01_timeline_hero.png)
+![CFX SCP Workstation Timeline](assets/screenshots/01_timeline_hero.png)
 
 ---
 
-## 🌟 Overview
+## 🎯 Why CFX SCP?
 
-**CFX SCP Workstation** is a standalone creative workstation purpose-built for video editors, scenepack creators, and post-production studios. It replaces tedious manual video cutting and face tagging with a unified hardware-accelerated pipeline:
+Making scenepacks in traditional editing software like **Premiere Pro**, **DaVinci Resolve**, or **After Effects** is frustrating:
+- ❌ **Hours of manual cutting**: Slicing every shot with the razor tool across a 2-hour movie takes forever.
+- ❌ **Cluttered, overwhelming interface**: Dozens of panels, complex tracks, audio mixers, and settings you don't need just to cut scenes.
+- ❌ **Manual character hunting**: Scrubbing back and forth to find scenes of a specific character or actor.
+- ❌ **Tedious exports**: Manually setting in/out points for every single scene to export individual clips.
 
-$$\mathbf{\text{Media Ingest \& GPU Radar}} \longrightarrow \mathbf{\text{Timeline Studio}} \longrightarrow \mathbf{\text{AI Character Categories}} \longrightarrow \mathbf{\text{Batch Export}}$$
+**CFX SCP is built for one job**: turning full movies and episodes into clean, organized scenepacks effortlessly.
 
----
-
-## 🚀 Key Features
-
-### 1. ⚡ GPU-Accelerated Boundary Detection (6.0x+ Speed)
-- Hardware-accelerated **NVIDIA NVDEC** and **D3D11VA** video decode pipeline offloads 100% of 4K H.264/HEVC decoding from CPU to GPU.
-- Scans full-length feature films at **6.0x+ real-time speed** (145+ FPS on NVIDIA GPUs).
-- Pre-warms proxy thumbnail LRU caches on the fly.
-- Linear progressive workflow: the ingest radar auto-vanishes upon completion, keeping the editor clean and focused.
-
-![GPU Boundary Detection Radar](assets/screenshots/02_gpu_boundary_radar.png)
+```
+Drop Movie / Episode ➔ Auto-Cut Scenes (GPU) ➔ Pick Your Characters ➔ Export Clean Clips
+```
 
 ---
 
-### 2. 🎞️ High-Performance Timeline Studio
-- **60 FPS Timeline Canvas**: Ultra-smooth rendering, timecode ruler, and precision playhead navigation.
-- **Continuous Playback Engine**: Stream uninterrupted across cut boundaries with zero playback pauses.
-- **Keyboard-First Workflow**: Seamless stepping with `↑` / `↓` keys, full-screen preview with `F`, ripple trimming, and quick clip tagging (`Q`).
+## 🚀 How It Works
+
+### 1. ⚡ Fast GPU Scene Detection (No Manual Slicing)
+Drop in any video file (1080p, 4K, H.264, HEVC). The built-in GPU engine scans the entire movie and finds every cut point automatically.
+- Offloads decoding to your **NVIDIA / Intel / AMD GPU** for fast scanning.
+- Pre-caches thumbnails so you never wait for frames to load.
+- **Distraction-free**: As soon as detection finishes, the detection radar hides itself automatically so your workspace stays clean and focused on your timeline.
+
+![GPU Scene Detection](assets/screenshots/02_gpu_boundary_radar.png)
 
 ---
 
-### 3. 👥 AI Character Detection & Custom Import
-- **ArcFace 512-dim Embeddings on GPU**: Powered by **DirectML** on NVIDIA GPUs, instantly clustering actor faces across lighting, makeup, and angle variations.
-- **Custom Import Selection**: Choose whether to import your **Single Lead (Hero)**, **Top Duo**, **Top 3**, **Top 4**, or any custom combination of detected characters with one click.
-- **Character Categories Matrix**: Instantly associates recurring cuts to character roles (Hero, Heroine, Villain, Love Scenes, Fight Scenes, etc.) in milliseconds via pure matrix dot-products.
+### 2. 🎞️ Clean, Fast Timeline Studio
+No multi-track mess or nested timelines. Just a clean, responsive single timeline built specifically for reviewing cuts.
+- **Smooth 60 FPS playback**: Fluid scrubbing and continuous playback across scene cuts without stutter.
+- **Keyboard-first shortcuts**: Use `↑` / `↓` to jump between cuts, `Space` to play/pause, and `F` for full-screen preview.
+- **Fast trimming**: Adjust cut boundaries with simple hotkeys or drag handles.
+
+---
+
+### 3. 👥 AI Character Detection & Selection
+Stop manually hunting through 2 hours of footage to find scenes of your favorite character.
+- **Smart Face Clustering**: AI scans detected scenes and automatically groups them by actor.
+- **Custom Character Selection**: Choose to import your **Single Lead (Hero)**, **Top Duo**, **Top 3**, **Top 4**, or select custom characters with one click.
+- **Character Categories**: Easily organize scenes into roles (Hero, Heroine, Villain, Love Scenes, Action, etc.).
 
 <div align="center">
-  <img src="assets/screenshots/03_face_picker_import.png" alt="AI Face Picker & Custom Import Selection" width="49%" />
+  <img src="assets/screenshots/03_face_picker_import.png" alt="AI Face Picker & Custom Lead Selection" width="49%" />
   <img src="assets/screenshots/04_character_categories.png" alt="Character Categories Matrix" width="49%" />
 </div>
 
 ---
 
-### 4. 📦 Multi-Process Batch & Character Exporter
-- Export all cuts, selected timeline clips, or **export by specific character/category**.
-- Save as individual trimmed MP4s or join into one continuous character supercut.
-- Hardware-accelerated rendering using **NVIDIA NVENC** (HEVC / H.264) and Apple ProRes.
+### 4. 📦 1-Click Clean Export
+Export ready-to-edit scenepacks tailored to your workflow:
+- **Export by Character**: Export only the scenes where your selected character appears.
+- **Individual Clips or Supercut**: Save scenes as separate trimmed MP4 clips or join them into one continuous file.
+- **Fast Rendering**: Hardware-accelerated encoding via **NVIDIA NVENC** and multi-threading keeps export times short.
 
 ![Category & Character Exporter](assets/screenshots/05_category_export_modal.png)
 
 ---
 
-### 5. ⚙️ Hardware Acceleration & Engine Preferences
-- Fine-grained control over GPU decoders, hardware encoders, face detection batch sizes, and thread pools.
-- Built-in hardware detection automatically configures optimal performance profiles for your NVIDIA / AMD / Intel GPU.
+### 5. ⚙️ Hardware & Performance Settings
+Customize performance to match your PC. Configure GPU decoders, face detection batch sizes, and encoding presets with simple, clear options.
 
-![Hardware Acceleration Preferences](assets/screenshots/06_hardware_settings.png)
+![Hardware Settings](assets/screenshots/06_hardware_settings.png)
 
 ---
 
-### 6. 🔄 Silent In-Place Software Updates
-- Built-in updater engine with **cryptographic SHA-256 hash verification**.
-- Seamless background checks for new versions.
-- In-place silent installer helper upgrades and relaunches the workstation without manual re-installation.
+### 6. 🔄 One-Click In-App Updates
+Stay up to date without manually checking GitHub or reinstalling. Click **`🔄 Updates`** in the top bar to check for new releases and update automatically.
 
 ---
 
 ## 📥 Download & Installation
 
-1. Go to the [**Latest Official Release**](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest).
+1. Go to the [**Latest Release**](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest).
 2. Download **`Cfx_SCP_Workstation_Setup.exe`**.
-3. Run the installer wizard and follow the prompts.
-4. Launch **CFX SCP Workstation** from your desktop or start menu.
-
-> **In-App Updating**: Once installed, CFX SCP automatically checks for updates daily or whenever you click the **`🔄 Updates`** button on the top toolbar.
+3. Run the installer and launch **CFX SCP Workstation**.
 
 ---
 
@@ -92,32 +98,14 @@ $$\mathbf{\text{Media Ingest \& GPU Radar}} \longrightarrow \mathbf{\text{Timeli
 | Component | Minimum | Recommended |
 | :--- | :--- | :--- |
 | **Operating System** | Windows 10 (64-bit) | Windows 11 (64-bit) |
-| **Processor** | Intel Core i5 / AMD Ryzen 5 (4+ cores) | Intel Core i7 / AMD Ryzen 7 (8+ cores) |
-| **Memory (RAM)** | 8 GB RAM | 16 GB - 32 GB RAM |
-| **Graphics (GPU)** | DirectX 12 compatible GPU | NVIDIA GeForce RTX / Quadro GPU (4GB+ VRAM) |
-| **Storage** | 2 GB free space for installation | NVMe SSD for fast 4K video caching & scrubbing |
+| **Processor** | Intel Core i5 / AMD Ryzen 5 | Intel Core i7 / AMD Ryzen 7 |
+| **RAM** | 8 GB | 16 GB or more |
+| **Graphics (GPU)** | DirectX 12 compatible GPU | NVIDIA GeForce GTX / RTX (4GB+ VRAM) |
+| **Storage** | 2 GB free disk space | SSD for fast 4K video scrubbing |
 
 ---
 
-## 🛡️ Release Integrity & Security
-
-Every release published in this repository includes:
-- An official Windows setup executable: `Cfx_SCP_Workstation_Setup.exe`.
-- A machine-readable release manifest: `latest.json` containing the **SHA-256 checksum** for cryptographic verification.
-
-```json
-{
-  "app": "CFX SCP Workstation",
-  "version": "2.0.1",
-  "minimum_supported_version": "2.0.0",
-  "installer_url": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.0.1/Cfx_SCP_Workstation_Setup.exe",
-  "sha256": "088C03C64AE0817260C26AEFC41C3F0086101B7B63516081FA5030848BD9FA74"
-}
-```
-
----
-
-## 📄 License & Attribution
+## 📄 License
 
 Copyright &copy; 2026 **CFX Studios**. All rights reserved.  
-Engineered for industrial performance video workflows.
+Built for scenepack makers, fan editors, and video creators.
