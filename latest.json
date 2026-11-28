@@ -4,6 +4,6 @@
   "minimum_supported_version": "2.0.0",
   "installer_url": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.0.1/Cfx_SCP_Workstation_Setup.exe",
   "release_page": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/tag/v2.0.1",
-  "sha256": "088C03C64AE0817260C26AEFC41C3F0086101B7B63516081FA5030848BD9FA74",
-  "release_notes": "### What's New in v2.0.1\n- Performance optimizations and bug fixes for CFX SCP Workstation.\n- Automated silent in-app updates."
+  "sha256": "92AF8C4B307ECC9A96736397846FD75362849A925A162FE8552A65C96A456E2E",
+  "release_notes": "### What's New in CFX SCP Workstation v2.0.1\n- Standalone production build with PySide6 & DirectML GPU runtime.\n- Fast GPU boundary detection with auto-collapsing radar.\n- Streamlined Timeline Studio with continuous 60 FPS playback.\n- AI Character Categories & custom import selection (Hero, Duo, Top 3/4).\n- 1-click batch exporter by character/category.\n- Automated silent in-app updates with SHA-256 verification."
 }
