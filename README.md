@@ -10,7 +10,7 @@
 
 ---
 
-![CFX SCP Workstation Timeline](assets/screenshots/01_timeline_hero.png)
+![CFX SCP Workstation Timeline](assets/screenshots/01_timeline_hero_v2.png)
 
 ---
 
@@ -28,7 +28,7 @@ Making scenepacks in traditional editing software like **Premiere Pro**, **DaVin
 Drop Movie / Episode ➔ Auto-Cut Scenes (GPU) ➔ Pick Your Characters ➔ Export Clean Clips
 ```
 
-![Studio Launchpad](assets/screenshots/00_studio_launchpad.png)
+![Studio Launchpad](assets/screenshots/00_studio_launchpad_v2.png)
 
 ---
 
@@ -40,7 +40,7 @@ Drop in any video file (1080p, 4K, H.264, HEVC). The built-in GPU engine scans t
 - Pre-caches thumbnails so you never wait for frames to load.
 - **Distraction-free**: As soon as detection finishes, the detection radar hides itself automatically so your workspace stays clean and focused on your timeline.
 
-![GPU Scene Detection](assets/screenshots/02_gpu_boundary_radar.png)
+![GPU Scene Detection](assets/screenshots/02_gpu_boundary_radar_v2.png)
 
 ---
 
@@ -62,8 +62,8 @@ Stop manually hunting through 2 hours of footage to find scenes of your favorite
 - **Mute Audio Option**: Toggle audio off with a single click to produce pristine muted scenepacks for edits.
 
 <div align="center">
-  <img src="assets/screenshots/03_face_picker_import.png" alt="AI Face Picker & Custom Lead Selection" width="49%" />
-  <img src="assets/screenshots/04_character_categories.png" alt="Character Categories Matrix & Audio Settings" width="49%" />
+  <img src="assets/screenshots/03_face_picker_import_v2.png" alt="AI Face Picker & Custom Lead Selection" width="49%" />
+  <img src="assets/screenshots/04_character_categories_v2.png" alt="Character Categories Matrix & Audio Settings" width="49%" />
 </div>
 
 ---
@@ -74,14 +74,14 @@ Export ready-to-edit scenepacks tailored to your workflow:
 - **Individual Clips or Supercut**: Save scenes as separate trimmed MP4 clips or join them into one continuous file.
 - **Hardware-Accelerated NVENC**: Multi-process worker pool encodes thousands of clips in parallel with frame-exact accuracy.
 
-![Parallel Batch Exporter](assets/screenshots/05_batch_export.png)
+![Parallel Batch Exporter](assets/screenshots/05_batch_export_v2.png)
 
 ---
 
 ### 5. ⚙️ Hardware & Performance Settings
 Customize performance to match your PC. Configure GPU encoders (NVENC, AMF, CPU), playback behavior, memory cache limits, and run built-in system diagnostics from the unified Settings center.
 
-![Hardware & Playback Settings](assets/screenshots/06_hardware_settings.png)
+![Hardware & Playback Settings](assets/screenshots/06_hardware_settings_v2.png)
 
 ---
 
