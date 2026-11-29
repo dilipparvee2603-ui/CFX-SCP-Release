@@ -28,6 +28,8 @@ Making scenepacks in traditional editing software like **Premiere Pro**, **DaVin
 Drop Movie / Episode ➔ Auto-Cut Scenes (GPU) ➔ Pick Your Characters ➔ Export Clean Clips
 ```
 
+![Studio Launchpad](assets/screenshots/00_studio_launchpad.png)
+
 ---
 
 ## 🚀 How It Works
@@ -45,20 +47,23 @@ Drop in any video file (1080p, 4K, H.264, HEVC). The built-in GPU engine scans t
 ### 2. 🎞️ Clean, Fast Timeline Studio
 No multi-track mess or nested timelines. Just a clean, responsive single timeline built specifically for reviewing cuts.
 - **Smooth 60 FPS playback**: Fluid scrubbing and continuous playback across scene cuts without stutter.
+- **Continuous Playback**: Stream seamlessly across scene cuts with dedicated transport repeat toggle (`Ctrl+Shift+Space`).
+- **Visual Category Overlays**: Color-coded character badges (`1 HERO`, `2 HEROINE`, etc.) directly on the filmstrip.
+- **Translucent Card Architecture**: Refined, low-opacity card section borders designed to reduce eye strain during long editorial sessions.
 - **Keyboard-first shortcuts**: Use `↑` / `↓` to jump between cuts, `Space` to play/pause, and `F` for full-screen preview.
-- **Fast trimming**: Adjust cut boundaries with simple hotkeys or drag handles.
 
 ---
 
 ### 3. 👥 AI Character Detection & Selection
 Stop manually hunting through 2 hours of footage to find scenes of your favorite character.
-- **Smart Face Clustering**: AI scans detected scenes and automatically groups them by actor.
+- **Smart Face Clustering**: AI scans detected scenes and automatically groups recurring faces using GPU-accelerated DirectML ArcFace embeddings.
 - **Custom Character Selection**: Choose to import your **Single Lead (Hero)**, **Top Duo**, **Top 3**, **Top 4**, or select custom characters with one click.
-- **Character Categories**: Easily organize scenes into roles (Hero, Heroine, Villain, Love Scenes, Action, etc.).
+- **De-cluttered Category Matrix**: Clean middle column with frame-exact timecodes and thumbnails, without redundant buttons.
+- **Mute Audio Option**: Toggle audio off with a single click to produce pristine muted scenepacks for edits.
 
 <div align="center">
   <img src="assets/screenshots/03_face_picker_import.png" alt="AI Face Picker & Custom Lead Selection" width="49%" />
-  <img src="assets/screenshots/04_character_categories.png" alt="Character Categories Matrix" width="49%" />
+  <img src="assets/screenshots/04_character_categories.png" alt="Character Categories Matrix & Audio Settings" width="49%" />
 </div>
 
 ---
@@ -67,16 +72,16 @@ Stop manually hunting through 2 hours of footage to find scenes of your favorite
 Export ready-to-edit scenepacks tailored to your workflow:
 - **Export by Character**: Export only the scenes where your selected character appears.
 - **Individual Clips or Supercut**: Save scenes as separate trimmed MP4 clips or join them into one continuous file.
-- **Fast Rendering**: Hardware-accelerated encoding via **NVIDIA NVENC** and multi-threading keeps export times short.
+- **Hardware-Accelerated NVENC**: Multi-process worker pool encodes thousands of clips in parallel with frame-exact accuracy.
 
-![Category & Character Exporter](assets/screenshots/05_category_export_modal.png)
+![Parallel Batch Exporter](assets/screenshots/05_batch_export.png)
 
 ---
 
 ### 5. ⚙️ Hardware & Performance Settings
-Customize performance to match your PC. Configure GPU decoders, face detection batch sizes, and encoding presets with simple, clear options.
+Customize performance to match your PC. Configure GPU encoders (NVENC, AMF, CPU), playback behavior, memory cache limits, and run built-in system diagnostics from the unified Settings center.
 
-![Hardware Settings](assets/screenshots/06_hardware_settings.png)
+![Hardware & Playback Settings](assets/screenshots/06_hardware_settings.png)
 
 ---
 
