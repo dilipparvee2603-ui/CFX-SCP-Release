@@ -1,9 +1,9 @@
 {
   "app": "CFX SCP Workstation",
-  "version": "2.0.1",
+  "version": "2.2.1",
   "minimum_supported_version": "2.0.0",
-  "installer_url": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.0.1/Cfx_SCP_Workstation_Setup.exe",
-  "release_page": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/tag/v2.0.1",
-  "sha256": "92AF8C4B307ECC9A96736397846FD75362849A925A162FE8552A65C96A456E2E",
-  "release_notes": "### What's New in CFX SCP Workstation v2.0.1\n- Standalone production build with PySide6 & DirectML GPU runtime.\n- Fast GPU boundary detection with auto-collapsing radar.\n- Streamlined Timeline Studio with continuous 60 FPS playback.\n- AI Character Categories & custom import selection (Hero, Duo, Top 3/4).\n- 1-click batch exporter by character/category.\n- Automated silent in-app updates with SHA-256 verification."
+  "installer_url": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.1/Cfx_SCP_Workstation_Setup.exe",
+  "release_page": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/tag/v2.2.1",
+  "sha256": "35DF256ADA712A109A731734F48F2A39615D98B3DE4868EE547EC9B71C3D3A75",
+  "release_notes": "### What's New in CFX SCP Workstation v2.2.1\n- Full Studio Obsidian & Crimson luxury workstation interface upgrade.\n- Sleek high-contrast translucent cards with glowing crimson accents.\n- Modernized transport bar with Cascadia Code timecode and IN/OUT chips.\n- Enhanced Character Categories matrix with active glow roster cards and 1-click audio mute.\n- Scoped boundary detection radar & GPU accelerated ingestion dialogs.\n- Automated silent in-app updates with SHA-256 verification."
 }
