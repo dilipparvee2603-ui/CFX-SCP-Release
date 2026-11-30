@@ -1,17 +1,28 @@
-# CFX SCP — ScenePack Creator 🎬⚡
+# CFX SCP 🎬⚡
+### The Ultimate ScenePack Creator — Windows Workstation & Android Mobile
 
 [![Release](https://img.shields.io/github/v/release/dilipparvee2603-ui/CFX-SCP-Release?color=ef4444&label=Latest%20Release)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest)
-[![Platform - Windows](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-blue.svg)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest)
-[![Platform - Android](https://img.shields.io/badge/Platform-Android%207.0%2B-green.svg)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest)
-[![Hardware Acceleration](https://img.shields.io/badge/GPU%20Acceleration-NVIDIA%20NVDEC%20%7C%20DirectML-76B900.svg)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20%7C%20Android%207.0%2B-blue.svg)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release)
+[![Hardware Acceleration](https://img.shields.io/badge/Hardware%20Acceleration-NVIDIA%20NVDEC%20%7C%20DirectML%20%7C%20ARM64-76B900.svg)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release)
 [![License](https://img.shields.io/badge/License-Proprietary-orange.svg)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release)
 
-> **Effortless scenepack creation — without the clutter of traditional video editors.**  
-> Cut full movies, find character scenes with AI, and export clean clips in minutes on **Windows** and **Android**.
+> **Effortless scenepack creation — without the clutter of Premiere Pro.**  
+> Cut full movies, find character scenes with AI, and export clean clips in minutes on desktop and mobile.
 
 ---
 
 ![CFX SCP Workstation Timeline](assets/screenshots/01_timeline_hero_v2.png)
+
+---
+
+## 📥 Downloads & Installation
+
+Get the latest official builds directly from the [**Releases Page**](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest):
+
+| Platform | Package | Architecture | Direct Download |
+| :--- | :--- | :--- | :--- |
+| **🪟 Windows Desktop** | `Cfx_SCP_Workstation_Setup.exe` | x64 (Win 10/11) | [Download Setup (.exe)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest) |
+| **📱 Android Mobile** | `Cfx_SCP_Android.apk` | Universal (ARM64 / ARMv7) | [Download APK (.apk)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest) |
 
 ---
 
@@ -23,48 +34,44 @@ Making scenepacks in traditional editing software like **Premiere Pro**, **DaVin
 - ❌ **Manual character hunting**: Scrubbing back and forth to find scenes of a specific character or actor.
 - ❌ **Tedious exports**: Manually setting in/out points for every single scene to export individual clips.
 
-**CFX SCP is built for one job**: turning full movies and episodes into clean, organized scenepacks effortlessly.
+**CFX SCP is purpose-built for one job**: turning full movies and episodes into clean, organized scenepacks effortlessly.
 
 ```
 Drop Movie / Episode ➔ Auto-Cut Scenes (GPU) ➔ Pick Your Characters ➔ Export Clean Clips
 ```
 
----
-
-## 📥 Download Packages
-
-Download the latest version for your platform:
-
-| Platform | Download Package | Format | Compatibility | Direct Link |
-| :--- | :--- | :--- | :--- | :--- |
-| **🪟 Windows Desktop** | `Cfx_SCP_Workstation_Setup.exe` | Inno Setup (64-bit) | Windows 10 & 11 | [Download Windows Setup](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest) |
-| **📱 Android Mobile** | `Cfx_SCP_Android.apk` | Standalone APK | Android 7.0+ (ARM64 / v7a) | [Download Android APK](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest) |
+![Studio Launchpad](assets/screenshots/00_studio_launchpad_v2.png)
 
 ---
 
-## 💻 Windows Workstation Features
+## 🚀 Key Features
 
-### 1. ⚡ Fast GPU Scene Boundary Radar
+### 1. ⚡ Fast GPU Scene Boundary Radar (No Manual Slicing)
 Drop in any video file (1080p, 4K, H.264, HEVC). The built-in GPU engine scans the entire movie and finds every cut point automatically.
-- Offloads decoding to your **NVIDIA / Intel / AMD GPU** for fast scanning.
+- Offloads decoding to your **NVIDIA / Intel / AMD GPU** for high-speed scanning.
 - Pre-caches thumbnails so you never wait for frames to load.
-- **Distraction-free**: Radar overlay auto-collapses as soon as detection finishes.
+- **Distraction-Free**: As soon as detection finishes, the radar cleanly auto-collapses so your workspace stays focused on your cuts.
 
 ![GPU Scene Detection](assets/screenshots/02_gpu_boundary_radar_v2.png)
 
 ---
 
 ### 2. 🎞️ Clean, Fast Timeline Studio
-- **Fluid 60 FPS playback**: Smooth scrubbing and continuous playback across scene cuts without stutter.
-- **Studio Transport Bar**: Monospace `Cascadia Code` timecode telemetry with `IN` and `OUT` chips.
-- **Translucent Card Architecture**: High-contrast Obsidian & Crimson dark theme designed to reduce eye strain.
+No multi-track mess or nested timelines. Just a clean, responsive single timeline built specifically for reviewing cuts.
+- **Smooth 60 FPS playback**: Fluid scrubbing and continuous playback across scene cuts without stutter.
+- **Continuous Playback**: Stream seamlessly across scene cuts with dedicated transport repeat toggle (`Ctrl+Shift+Space`).
+- **Visual Category Overlays**: Color-coded character badges (`1 HERO`, `2 HEROINE`, etc.) directly on the filmstrip.
+- **Translucent Card Architecture**: Refined, low-opacity card section borders designed to reduce eye strain during long editorial sessions.
+- **Keyboard-first shortcuts**: Use `↑` / `↓` to jump between cuts, `Space` to play/pause, and `F` for full-screen preview.
 
 ---
 
 ### 3. 👥 AI Character Detection & Selection
-- **Smart Face Clustering**: AI scans detected scenes and automatically groups recurring faces using DirectML ArcFace GPU embeddings.
-- **One-Click Lead Selection**: Instant presets for **Single Lead (Hero)**, **Top Duo**, **Top 3**, **Top 4**, or custom roster selection.
-- **Mute Audio Option**: Toggle audio off with a single click to produce pristine muted scenepacks for editors.
+Stop manually hunting through 2 hours of footage to find scenes of your favorite character.
+- **Smart Face Clustering**: AI scans detected scenes and automatically groups recurring faces using GPU-accelerated DirectML ArcFace embeddings.
+- **Custom Character Selection**: Choose to import your **Single Lead (Hero)**, **Top Duo**, **Top 3**, **Top 4**, or select custom characters with one click.
+- **De-cluttered Category Matrix**: Clean middle column with frame-exact timecodes and thumbnails, without redundant buttons.
+- **Mute Audio Option**: Toggle audio off with a single click to produce pristine muted scenepacks for edits.
 
 <div align="center">
   <img src="assets/screenshots/03_face_picker_import_v2.png" alt="AI Face Picker & Custom Lead Selection" width="49%" />
@@ -73,50 +80,51 @@ Drop in any video file (1080p, 4K, H.264, HEVC). The built-in GPU engine scans t
 
 ---
 
-### 4. 📦 1-Click Parallel GPU Exporter
-- **Export by Character**: Export only scenes containing your selected character.
-- **Individual Clips or Supercut**: Save scenes as separate trimmed MP4 clips or join them seamlessly into one continuous supercut.
+### 4. 📦 1-Click Clean Export
+Export ready-to-edit scenepacks tailored to your workflow:
+- **Export by Character**: Export only the scenes where your selected character appears.
+- **Individual Clips or Supercut**: Save scenes as separate trimmed MP4 clips or join them into one continuous file.
 - **Hardware-Accelerated NVENC**: Multi-process worker pool encodes thousands of clips in parallel with frame-exact accuracy.
 
 ![Parallel Batch Exporter](assets/screenshots/05_batch_export_v2.png)
 
 ---
 
-### 5. 🔄 Automated Silent In-App Updates
-Stay up to date without manually checking GitHub or reinstalling. Background update checks with cryptographic SHA-256 verification.
+### 5. 📱 CFX SCP on Android (Portable Mobile Slicing)
+Cut scenepacks anywhere directly on your Android phone or tablet:
+- **Mobile Hardware Acceleration**: Native ARM64 keyframe analysis and slicing.
+- **Lossless Embedded FFmpeg**: Embedded `ffmpeg_kit_flutter_new` slices clips instantly without re-encoding or quality degradation.
+- **Direct Gallery Integration**: Save exported clips straight to your device’s Photo Gallery (`/storage/emulated/0/DCIM/` & `/Movies/SceneCuts/`).
+- **In-App Auto-Updates**: Automatically checks for new versions with 1-click update installation.
 
 ---
 
-## 📱 Android Mobile Workstation Features
-
-CFX SCP for Android brings high-speed scene cutting to your mobile device:
-
-* **⚡ Mobile Hardware Acceleration**: Native ARM64 `ffmpeg_kit_flutter_new` engine splits scenes without re-encoding or quality loss.
-* **📂 Direct Gallery Integration**: Exported clips save automatically to your phone's Camera Roll / Gallery (`/Movies/SceneCuts/`).
-* **🔄 Seamless Mobile Auto-Updates**: In-app self-updater checks [CFX-SCP-Release](https://github.com/dilipparvee2603-ui/CFX-SCP-Release) and updates your APK with one tap.
-* **💾 Auto-Save Sessions**: Pause and resume your scene cutting sessions anytime without losing progress.
-* **🛡️ 100% Offline & Private**: Zero cloud uploads required; your media stays on your device.
+### 6. 🔄 Automated In-App Updates (Windows & Android)
+Stay up to date without manually checking GitHub or reinstalling:
+- **Windows**: Built-in background checks verify releases via `latest.json` with cryptographic SHA-256 verification.
+- **Android**: Background checks verify `latest-android.json` and download/install APK updates with live progress indicators.
 
 ---
 
-## ⚙️ System Requirements
+## 🛠️ Installation Guides
 
-### Windows
-| Component | Minimum | Recommended |
-| :--- | :--- | :--- |
-| **OS** | Windows 10 (64-bit) | Windows 11 (64-bit) |
-| **Processor** | Intel Core i5 / AMD Ryzen 5 | Intel Core i7 / AMD Ryzen 7 |
-| **RAM** | 8 GB | 16 GB or more |
-| **Graphics (GPU)** | DirectX 12 compatible GPU | NVIDIA GeForce GTX / RTX (4GB+ VRAM) |
-| **Storage** | 2 GB free disk space | SSD for fast 4K video scrubbing |
+### 🪟 Windows Setup
+1. Download **`Cfx_SCP_Workstation_Setup.exe`** from the [Latest Release](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest).
+2. Run the installer wizard and launch **CFX SCP Workstation**.
 
-### Android
-| Component | Minimum | Recommended |
+### 📱 Android Setup
+1. Download **`Cfx_SCP_Android.apk`** on your Android device from the [Latest Release](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest).
+2. Tap the downloaded file to install (*enable "Install unknown apps" in Android settings if prompted*).
+3. Open **CFX SCP** and start cutting clips!
+
+---
+
+## 💻 System Requirements
+
+| Platform | Minimum Specs | Recommended Specs |
 | :--- | :--- | :--- |
-| **OS** | Android 7.0 (Nougat, API 24) | Android 11+ (API 30+) |
-| **Architecture** | ARM64-v8a / armeabi-v7a | ARM64-v8a (64-bit) |
-| **RAM** | 4 GB | 6 GB or more |
-| **Storage** | 500 MB free space | Fast UFS storage for 4K video export |
+| **Windows Desktop** | Windows 10 (64-bit), 8 GB RAM, DirectX 12 GPU | Windows 11 (64-bit), 16 GB RAM, NVIDIA GTX/RTX GPU |
+| **Android Mobile** | Android 7.0 (Nougat), 3 GB RAM, ARM64 | Android 11+ (API 30+), 6 GB RAM, Snapdragon / Dimensity |
 
 ---
 
