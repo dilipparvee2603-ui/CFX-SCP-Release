@@ -128,6 +128,15 @@ Stay up to date without manually checking GitHub or reinstalling:
 
 ---
 
+## 🛡️ Integrity & Checksums (v2.2.1)
+
+| Asset File | Size | SHA-256 Checksum |
+| :--- | :--- | :--- |
+| `Cfx_SCP_Workstation_Setup.exe` | 821.54 MB | `35DF256ADA712A109A731734F48F2A39615D98B3DE4868EE547EC9B71C3D3A75` |
+| `Cfx_SCP_Android.apk` | 272.97 MB | `85C37011DED4D2A223FFC9E67B8593DA7ADF9D2C306B58C98F4D21FC01F31B71` |
+
+---
+
 ## 📄 License & Community
 
 Copyright &copy; 2026 **CFX Studios**. All rights reserved.  
