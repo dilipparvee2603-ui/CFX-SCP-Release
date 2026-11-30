@@ -1,13 +1,33 @@
-# CFX SCP 🎬⚡
+<div align="center">
+
+# 🎬 CFX SCP ⚡
 ### The Ultimate ScenePack Creator — Windows Workstation & Android Mobile
 
-[![Release](https://img.shields.io/github/v/release/dilipparvee2603-ui/CFX-SCP-Release?color=ef4444&label=Latest%20Release)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20%7C%20Android%207.0%2B-blue.svg)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release)
-[![Hardware Acceleration](https://img.shields.io/badge/Hardware%20Acceleration-NVIDIA%20NVDEC%20%7C%20DirectML%20%7C%20ARM64-76B900.svg)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release)
-[![License](https://img.shields.io/badge/License-Proprietary-orange.svg)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release)
+[![Release](https://img.shields.io/github/v/release/dilipparvee2603-ui/CFX-SCP-Release?color=e50914&label=Latest%20Release&style=flat-square)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20%7C%20Android%207.0%2B-blue?style=flat-square)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release)
+[![Hardware Acceleration](https://img.shields.io/badge/Hardware%20Acceleration-NVIDIA%20NVDEC%20%7C%20DirectML%20%7C%20ARM64-76B900?style=flat-square)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release)
+[![License](https://img.shields.io/badge/Status-Official%20Production-orange?style=flat-square)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release)
+
+<br/>
+
+<!-- ================= TOP DESIGNED DOWNLOAD BUTTONS ================= -->
+<p align="center">
+  <a href="https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.1/Cfx_SCP_Workstation_Setup.exe">
+    <img src="https://img.shields.io/badge/DOWNLOAD%20FOR%20WINDOWS-v2.2.1%20Installer%20(.exe)-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=161b22" height="48" alt="Download CFX SCP for Windows" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.1/Cfx_SCP_Android.apk">
+    <img src="https://img.shields.io/badge/DOWNLOAD%20FOR%20ANDROID-v2.2.1%20Release%20(.apk)-238636?style=for-the-badge&logo=android&logoColor=white&labelColor=161b22" height="48" alt="Download CFX SCP for Android" />
+  </a>
+</p>
+<!-- ================================================================= -->
+
+<br/>
 
 > **Effortless scenepack creation — without the clutter of Premiere Pro.**  
 > Cut full movies, find character scenes with AI, and export clean clips in minutes on desktop and mobile.
+
+</div>
 
 ---
 
@@ -17,12 +37,30 @@
 
 ## 📥 Downloads & Installation
 
-Get the latest official builds directly from the [**Releases Page**](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest):
+Get the latest official builds directly with 1-click:
 
-| Platform | Package | Architecture | Direct Download |
-| :--- | :--- | :--- | :--- |
-| **🪟 Windows Desktop** | `Cfx_SCP_Workstation_Setup.exe` | x64 (Win 10/11) | [Download Setup (.exe)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest) |
-| **📱 Android Mobile** | `Cfx_SCP_Android.apk` | Universal (ARM64 / ARMv7) | [Download APK (.apk)](https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/latest) |
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <h3>🪟 Windows Desktop</h3>
+      <p><b>CFX SCP Workstation v2.2.1</b><br/>Windows 10 / 11 (64-bit)</p>
+      <a href="https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.1/Cfx_SCP_Workstation_Setup.exe">
+        <img src="https://img.shields.io/badge/Download-Installer%20(.exe)-0078D6?style=for-the-badge&logo=windows&logoColor=white" height="40" alt="Download Windows Installer" />
+      </a>
+      <br/><br/>
+      <sub>📦 Size: <b>821.54 MB</b> &bull; SHA-256 Verified</sub>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <h3>📱 Android Mobile</h3>
+      <p><b>CFX SCP Mobile v2.2.1 (Build 210)</b><br/>Android 7.0+ (ARM64 / ARMv7)</p>
+      <a href="https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.1/Cfx_SCP_Android.apk">
+        <img src="https://img.shields.io/badge/Download-Release%20APK%20(.apk)-238636?style=for-the-badge&logo=android&logoColor=white" height="40" alt="Download Android APK" />
+      </a>
+      <br/><br/>
+      <sub>📦 Size: <b>272.97 MB</b> &bull; In-App Auto-Updater</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
