@@ -31,7 +31,7 @@
 
 ---
 
-![CFX SCP Workstation Timeline](assets/screenshots/01_timeline_hero_v2.png)
+![CFX SCP Workstation Timeline](assets/screenshots/01_timeline_hero_v3.png)
 
 ---
 
