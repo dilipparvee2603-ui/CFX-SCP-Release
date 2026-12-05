@@ -112,7 +112,7 @@ Stop manually hunting through 2 hours of footage to find scenes of your favorite
 - **Mute Audio Option**: Toggle audio off with a single click to produce pristine muted scenepacks for edits.
 
 <div align="center">
-  <img src="assets/screenshots/03_face_picker_import_v2.png" alt="AI Face Picker & Custom Lead Selection" width="49%" />
+  <img src="assets/screenshots/03_face_picker_import_v3.png" alt="AI Face Picker & Custom Lead Selection" width="49%" />
   <img src="assets/screenshots/04_character_categories_v3.png" alt="Character Categories Matrix & Audio Settings" width="49%" />
 </div>
 
