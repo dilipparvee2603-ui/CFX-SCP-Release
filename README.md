@@ -130,10 +130,18 @@ Export ready-to-edit scenepacks tailored to your workflow:
 
 ### 5. 📱 CFX SCP on Android (Portable Mobile Slicing)
 Cut scenepacks anywhere directly on your Android phone or tablet:
-- **Mobile Hardware Acceleration**: Native ARM64 keyframe analysis and slicing.
-- **Lossless Embedded FFmpeg**: Embedded `ffmpeg_kit_flutter_new` slices clips instantly without re-encoding or quality degradation.
-- **Direct Gallery Integration**: Save exported clips straight to your device’s Photo Gallery (`/storage/emulated/0/DCIM/` & `/Movies/SceneCuts/`).
+- **Mobile Hardware Acceleration**: Native ARM64 keyframe analysis and slicing (`Sensitive` / `Balanced` / `Action` presets).
+- **Lossless Embedded FFmpeg**: Embedded `ffmpeg_kit_flutter_new` slices clips in **Lossless True (RAW)**, **Elite (CRF 16)**, or **Balanced (CRF 23)** with 1-tap **Mute Audio**.
+- **Direct Gallery & Desktop Sync**: Save exported clips straight to Photos/Gallery (`/DCIM/` & `/Movies/SceneCuts/`), Files, Google Drive, or **Desktop Wi-Fi Sync**.
 - **In-App Auto-Updates**: Automatically checks for new versions with 1-click update installation.
+
+<p align="center">
+  <img src="assets/screenshots/android_01_home.png" alt="CFX SCP Android Home" width="18%" />
+  <img src="assets/screenshots/android_02_scene_finder.png" alt="Scene Finder Presets" width="18%" />
+  <img src="assets/screenshots/android_03_scanning.png" alt="Finding Scenes Progress" width="18%" />
+  <img src="assets/screenshots/android_04_detected_clips.png" alt="Detected Clips & CRF Export" width="18%" />
+  <img src="assets/screenshots/android_05_export_ready.png" alt="Export Ready Save Options" width="18%" />
+</p>
 
 ---
 
