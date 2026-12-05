@@ -31,7 +31,7 @@
 
 ---
 
-![CFX SCP Workstation Timeline](assets/screenshots/01_timeline_hero_v3.png)
+![CFX SCP Workstation Timeline](assets/screenshots/01_timeline_hero_v4.png)
 
 ---
 
@@ -78,7 +78,7 @@ Making scenepacks in traditional editing software like **Premiere Pro**, **DaVin
 Drop Movie / Episode ➔ Auto-Cut Scenes (GPU) ➔ Pick Your Characters ➔ Export Clean Clips
 ```
 
-![Studio Launchpad](assets/screenshots/00_studio_launchpad_v2.png)
+![Studio Launchpad](assets/screenshots/00_studio_launchpad_v3.png)
 
 ---
 
@@ -90,7 +90,7 @@ Drop in any video file (1080p, 4K, H.264, HEVC). The built-in GPU engine scans t
 - Pre-caches thumbnails so you never wait for frames to load.
 - **Distraction-Free**: As soon as detection finishes, the radar cleanly auto-collapses so your workspace stays focused on your cuts.
 
-![GPU Scene Detection](assets/screenshots/02_gpu_boundary_radar_v2.png)
+![GPU Scene Detection](assets/screenshots/02_gpu_boundary_radar_v3.png)
 
 ---
 
@@ -113,7 +113,7 @@ Stop manually hunting through 2 hours of footage to find scenes of your favorite
 
 <div align="center">
   <img src="assets/screenshots/03_face_picker_import_v2.png" alt="AI Face Picker & Custom Lead Selection" width="49%" />
-  <img src="assets/screenshots/04_character_categories_v2.png" alt="Character Categories Matrix & Audio Settings" width="49%" />
+  <img src="assets/screenshots/04_character_categories_v3.png" alt="Character Categories Matrix & Audio Settings" width="49%" />
 </div>
 
 ---
@@ -124,7 +124,7 @@ Export ready-to-edit scenepacks tailored to your workflow:
 - **Individual Clips or Supercut**: Save scenes as separate trimmed MP4 clips or join them into one continuous file.
 - **Hardware-Accelerated NVENC**: Multi-process worker pool encodes thousands of clips in parallel with frame-exact accuracy.
 
-![Parallel Batch Exporter](assets/screenshots/05_batch_export_v2.png)
+![Parallel Batch Exporter](assets/screenshots/05_batch_export_v3.png)
 
 ---
 
