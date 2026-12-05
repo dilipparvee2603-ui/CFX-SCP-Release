@@ -12,8 +12,8 @@
 
 <!-- ================= TOP DESIGNED DOWNLOAD BUTTONS ================= -->
 <p align="center">
-  <a href="https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.1/Cfx_SCP_Workstation_Setup.exe">
-    <img src="https://img.shields.io/badge/DOWNLOAD%20FOR%20WINDOWS-v2.2.1%20Installer%20(.exe)-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=161b22" height="48" alt="Download CFX SCP for Windows" />
+  <a href="https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.3/Cfx_SCP_Workstation_Setup.exe">
+    <img src="https://img.shields.io/badge/DOWNLOAD%20FOR%20WINDOWS-v2.2.3%20Installer%20(.exe)-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=161b22" height="48" alt="Download CFX SCP for Windows" />
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.1/Cfx_SCP_Android.apk">
@@ -43,12 +43,12 @@ Get the latest official builds directly with 1-click:
   <tr>
     <td align="center" width="50%" valign="top">
       <h3>🪟 Windows Desktop</h3>
-      <p><b>CFX SCP Workstation v2.2.1</b><br/>Windows 10 / 11 (64-bit)</p>
-      <a href="https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.1/Cfx_SCP_Workstation_Setup.exe">
+      <p><b>CFX SCP Workstation v2.2.3</b><br/>Windows 10 / 11 (64-bit)</p>
+      <a href="https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.3/Cfx_SCP_Workstation_Setup.exe">
         <img src="https://img.shields.io/badge/Download-Installer%20(.exe)-0078D6?style=for-the-badge&logo=windows&logoColor=white" height="40" alt="Download Windows Installer" />
       </a>
       <br/><br/>
-      <sub>📦 Size: <b>821.54 MB</b> &bull; SHA-256 Verified</sub>
+      <sub>📦 Size: <b>821.55 MB</b> &bull; SHA-256 Verified</sub>
     </td>
     <td align="center" width="50%" valign="top">
       <h3>📱 Android Mobile</h3>
@@ -166,12 +166,12 @@ Stay up to date without manually checking GitHub or reinstalling:
 
 ---
 
-## 🛡️ Integrity & Checksums (v2.2.1)
+## 🛡️ Integrity & Checksums (Latest Releases)
 
-| Asset File | Size | SHA-256 Checksum |
-| :--- | :--- | :--- |
-| `Cfx_SCP_Workstation_Setup.exe` | 821.54 MB | `35DF256ADA712A109A731734F48F2A39615D98B3DE4868EE547EC9B71C3D3A75` |
-| `Cfx_SCP_Android.apk` | 272.97 MB | `85C37011DED4D2A223FFC9E67B8593DA7ADF9D2C306B58C98F4D21FC01F31B71` |
+| Asset File | Version | Size | SHA-256 Checksum |
+| :--- | :--- | :--- | :--- |
+| `Cfx_SCP_Workstation_Setup.exe` | v2.2.3 (Windows) | 821.55 MB | `5AE6DA952866CAC8A47EDCE60C7FB4540581778B69CA7E3D43E936D2BBECA122` |
+| `Cfx_SCP_Android.apk` | v2.2.1 (Android) | 272.97 MB | `85C37011DED4D2A223FFC9E67B8593DA7ADF9D2C306B58C98F4D21FC01F31B71` |
 
 ---
 

@@ -1,9 +1,9 @@
 {
   "app": "CFX SCP Workstation",
-  "version": "2.2.1",
+  "version": "2.2.3",
   "minimum_supported_version": "2.0.0",
-  "installer_url": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.1/Cfx_SCP_Workstation_Setup.exe",
-  "release_page": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/tag/v2.2.1",
-  "sha256": "35DF256ADA712A109A731734F48F2A39615D98B3DE4868EE547EC9B71C3D3A75",
-  "release_notes": "### What's New in CFX SCP Workstation v2.2.1\n- Full Studio Obsidian & Crimson luxury workstation interface upgrade.\n- Sleek high-contrast translucent cards with glowing crimson accents.\n- Modernized transport bar with Cascadia Code timecode and IN/OUT chips.\n- Enhanced Character Categories matrix with active glow roster cards and 1-click audio mute.\n- Scoped boundary detection radar & GPU accelerated ingestion dialogs.\n- Automated silent in-app updates with SHA-256 verification."
+  "installer_url": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.3/Cfx_SCP_Workstation_Setup.exe",
+  "release_page": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/tag/v2.2.3",
+  "sha256": "5AE6DA952866CAC8A47EDCE60C7FB4540581778B69CA7E3D43E936D2BBECA122",
+  "release_notes": "### What's New in CFX SCP Workstation v2.2.3\n- Smooth 60 FPS Continuous Playback: Fixed scene boundary glitching and stalled transitions on high-frame-rate videos for seamless playback across clips.\n- Timeline Audio Mute Toggle: Mute or unmute timeline playback directly from the transport bar or with the M shortcut key.\n- Focused Detection Workflow: Standardized Detection terminology and streamlined Timeline Studio without unrelated add-video controls.\n- UI & Launchpad Polish: Clean splash screen, redesigned Welcome layout, right-aligned dark Shortcuts keycap cards, and fixed status bar detection messages."
 }
