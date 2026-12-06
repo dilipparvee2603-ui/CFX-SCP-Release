@@ -1,9 +1,9 @@
 {
   "app": "CFX SCP Android",
-  "latest_version": "2.2.1",
+  "latest_version": "2.2.7",
   "version_code": 210,
-  "download_url": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.1/Cfx_SCP_Android.apk",
-  "release_page": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/tag/v2.2.1",
-  "sha256": "85C37011DED4D2A223FFC9E67B8593DA7ADF9D2C306B58C98F4D21FC01F31B71",
-  "release_notes": "### What's New in CFX SCP Android v2.2.1\n- 4K hardware-accelerated scene boundary detection.\n- Lossless clip export with embedded FFmpegKit engine.\n- Direct photo gallery integration.\n- Automated in-app update engine linked to official CFX-SCP-Release."
+  "download_url": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.7/Cfx_SCP_Android.apk",
+  "release_page": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/tag/v2.2.7",
+  "sha256": "25E3101C31A04188E2D62543E67552BF17C1FFAA934C64C575CF544F017F6E1E",
+  "release_notes": "### What's New in CFX SCP Android v2.2.7\n- 4K hardware-accelerated scene boundary detection.\n- Lossless clip export with embedded FFmpegKit engine.\n- Direct photo gallery integration.\n- Automated in-app update engine linked to official CFX-SCP-Release."
 }
