@@ -1,9 +1,9 @@
 {
   "app": "CFX SCP Workstation",
-  "version": "2.2.7",
+  "version": "2.2.8",
   "minimum_supported_version": "2.0.0",
-  "installer_url": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.7/Cfx_SCP_Workstation_Setup.exe",
-  "release_page": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/tag/v2.2.7",
-  "sha256": "CB9939C6190087E664CF6D48C6B89032D10688FD1C559AE1B375A7DFCDCAB6C2",
-  "release_notes": "### What's New in CFX SCP Workstation v2.2.7\n- Full Studio Obsidian & Crimson luxury workstation interface upgrade.\n- Sleek high-contrast translucent cards with glowing crimson accents.\n- Modernized transport bar with Cascadia Code timecode and IN/OUT chips.\n- Enhanced Character Categories matrix with active glow roster cards and 1-click audio mute.\n- Scoped boundary detection radar & GPU accelerated ingestion dialogs.\n- Automated silent in-app updates with SHA-256 verification."
+  "installer_url": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/download/v2.2.8/Cfx_SCP_Workstation_Setup.exe",
+  "release_page": "https://github.com/dilipparvee2603-ui/CFX-SCP-Release/releases/tag/v2.2.8",
+  "sha256": "97D24ED03B1A1B784C8989FE5B9849AF659FF01806A616142263B8BEDE42A893",
+  "release_notes": "### What's New in CFX SCP Workstation v2.2.8\n- Video Import Validation Fix: Fixed Create & Start Detection opening Timeline Studio when no video was selected; now requires a valid source video before creating a project or starting scene detection.\n- Official Website & Docs Links: Direct links to scenepackcreator.cfxstudios.in and online documentation in Launchpad, Help menu, Settings, and About.\n- Full Studio Obsidian & Crimson UI, 60 FPS continuous playback, timeline audio mute toggle (M), and GPU-accelerated detection & export."
 }
